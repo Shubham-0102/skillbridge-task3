@@ -1,0 +1,94 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f4ff;
+  color: #333;
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.6;
+}
+
+/* Container for Counter */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 300px;
+}
+
+h1 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.counter-display {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #333;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+#increase {
+  background: #28a745;
+  color: white;
+}
+
+#decrease {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-reset {
+  background: #6c757d;
+  color: white;
+}
+
+.warning {
+  color: red;
+  margin-top: 15px;
+  font-size: 0.9rem;
+  display: none;
+}
+
+/* Optional Footer */
+footer {
+  background: #ffffff;
+  color: #1d1c1c;
+  padding: 30px;
+  text-align: center;
+}
+
+footer a {
+  color: #161515;
+  text-decoration: none;
+}
